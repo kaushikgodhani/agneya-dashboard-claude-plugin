@@ -12,7 +12,7 @@ This plugin is for people who have an account on the Agneya dashboard.
   - website-report: one website in depth: pages, ad units, hours, countries, UTM values, and what got better or worse.
   - campaign-review: campaigns that lose or win over full days. Suggests, changes nothing.
   - price-rules: reads the numbers first, proposes floors from the website's own list, plans, asks, applies, and says when to look again.
-  - ad-inventory: create, change, publish and undo ad blocks and popups, with the right field for countries and pages.
+  - ad-inventory: create, change, publish and undo ad blocks and popups, make a quiz popup in one plan, with the right field for countries and pages.
   - website-setup: a new website, ad units, conversion tags and script settings, step by step.
 
 ## How to use
