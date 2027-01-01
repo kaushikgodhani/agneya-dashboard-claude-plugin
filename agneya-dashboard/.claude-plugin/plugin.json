@@ -1,7 +1,7 @@
 {
   "name": "agneya-dashboard",
   "displayName": "Agneya Dashboard",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Ask Claude about your Agneya dashboard: earnings, spend, profit and ROI of your websites and campaigns, and the setup of price rules, ad blocks, popups and websites. Changes are off until you allow them when connecting; every change is first shown as a plan and made only after your yes, and can be undone. By default at most 200 price rules or 25 ad blocks in one plan and 50 changes per person a day. Claude cannot spend money or edit campaigns.",
   "author": {
     "name": "Agneya",
